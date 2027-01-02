@@ -46,8 +46,8 @@
   <!-- Column 3: Total Repositories (Personal + Orgs) -->
   <g transform="translate(444, 68)">
     <text y="0" class="lbl">TOTAL REPOS</text>
-    <text y="38" class="val" fill="#ff0033">216</text>
-    <text y="58" class="sub" fill="#63697e">23 USER • 193 ORGS</text>
+    <text y="38" class="val" fill="#ff0033">217</text>
+    <text y="58" class="sub" fill="#63697e">23 USER • 194 ORGS</text>
   </g>
 
   <!-- Vertical Divider 3 -->
